@@ -1,2 +1,2 @@
 # MyPortfolio
-Repository for https://replit.com/@kvarshini1208/MyPortfolio
+Repository for https://my-portfolio--kvarshini1208.replit.app
